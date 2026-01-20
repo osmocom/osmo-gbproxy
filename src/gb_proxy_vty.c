@@ -474,11 +474,11 @@ static void log_set_bvc_filter(struct log_target *target,
 {
 	if (bvci) {
 		uintptr_t bvci_filter = *bvci | BVC_LOG_CTX_FLAG;
-		target->filter_map |= (1 << LOG_FLT_GB_BVC);
-		target->filter_data[LOG_FLT_GB_BVC] = (void *)bvci_filter;
-	} else if (target->filter_data[LOG_FLT_GB_BVC]) {
-		target->filter_map = ~(1 << LOG_FLT_GB_BVC);
-		target->filter_data[LOG_FLT_GB_BVC] = NULL;
+		log_set_filter(target, LOG_FLT_GB_BVC, true);
+		log_set_filter_data(target, LOG_FLT_GB_BVC, (void *)bvci_filter);
+	} else if (log_get_filter(target, LOG_FLT_GB_BVC)) {
+		log_set_filter(target, LOG_FLT_GB_BVC, false);
+		log_set_filter_data(target, LOG_FLT_GB_BVC, NULL);
 	}
 }
 
