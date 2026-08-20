@@ -10,7 +10,7 @@ Build-Depends: debhelper (>= 10),
                libtool,
                pkg-config,
                libtalloc-dev,
-               libosmocore-dev (>= 1.10.0),
+               libosmocore-dev (>= 1.14.2),
                osmo-gsm-manuals-dev (>= 1.6.0)
 Standards-Version: 3.9.8
 Vcs-Git: https://gitea.osmocom.org/cellular-infrastructure/osmo-gbproxy

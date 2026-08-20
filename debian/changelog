@@ -1,3 +1,9 @@
+osmo-gbproxy (1:0.5.2) unstable; urgency=medium
+
+  * Avoid accessing struct log_target members directly
+
+ -- Pau Espin Pedrol <pespin@sysmocom.de>  Thu, 20 Aug 2026 13:21:48 +0200
+
 osmo-gbproxy (1:0.5.1) unstable; urgency=medium
 
   * jenkins.sh: Use --disable-doxygen configure param
